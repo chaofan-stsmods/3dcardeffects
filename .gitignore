@@ -1,0 +1,9 @@
+*.iml
+/.idea/
+~*.xlsx
+/target/
+steam_appid.txt
+*.log
+*.jar
+sendToDevs/
+/dependency-reduced-pom.xml
